@@ -563,6 +563,10 @@ input:focus {
     --header-height: 184px;
   }
 
+  html {
+    scroll-padding-top: calc(var(--header-height) + 18px);
+  }
+
   .score-ribbon {
     grid-template-columns: 1fr;
   }
@@ -577,7 +581,12 @@ input:focus {
   }
 
   .control-panel {
+    position: static;
     grid-template-columns: 1fr 1fr;
+  }
+
+  .question-card {
+    scroll-margin-top: calc(var(--header-height) + 18px);
   }
 
   .search-control {
@@ -640,7 +649,6 @@ input:focus {
   }
 
   .control-panel {
-    top: var(--header-height);
     grid-template-columns: 1fr;
     margin-inline: -4px;
   }
