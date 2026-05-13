@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10151f" />
+    <title>Comprehensive Statistics Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="#top" aria-label="Comprehensive Statistics Quiz home">
+          <span class="brand-mark">S</span>
+          <span>
+            <strong>Stats Quiz</strong>
+            <small>77-item review lab</small>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span class="theme-icon" aria-hidden="true">D</span>
+          </button>
+          <button class="primary-button" id="resetQuiz" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="score-ribbon" aria-label="Quiz score tracker">
+        <div class="overall-score">
+          <span>Overall</span>
+          <strong id="overallScore">0/77</strong>
+          <em id="overallPercent">0%</em>
+        </div>
+        <div class="score-progress" aria-hidden="true">
+          <span id="overallBar"></span>
+        </div>
+        <div class="category-scores" id="categoryScores"></div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Basic Math &bull; Statistics &bull; Data Presentation</p>
+          <h1 id="pageTitle">Comprehensive Statistics Quiz</h1>
+          <p>
+            Practice the full schema with instant feedback, explanations, category scores, and a tracker that stays visible while you scroll.
+          </p>
+        </div>
+        <div class="hero-stats" aria-label="Quiz summary">
+          <div>
+            <strong id="totalQuestions">77</strong>
+            <span>Questions</span>
+          </div>
+          <div>
+            <strong id="answeredCount">0</strong>
+            <span>Answered</span>
+          </div>
+          <div>
+            <strong id="correctCount">0</strong>
+            <span>Correct</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="control-panel" aria-label="Quiz controls">
+        <label class="control">
+          <span>Category</span>
+          <select id="categoryFilter">
+            <option value="all">All categories</option>
+          </select>
+        </label>
+        <label class="control">
+          <span>Difficulty</span>
+          <select id="difficultyFilter">
+            <option value="all">All difficulties</option>
+            <option value="easy">Easy</option>
+            <option value="moderate">Moderate</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <label class="control">
+          <span>Status</span>
+          <select id="statusFilter">
+            <option value="all">All questions</option>
+            <option value="unanswered">Unanswered</option>
+            <option value="correct">Correct</option>
+            <option value="incorrect">Needs review</option>
+          </select>
+        </label>
+        <label class="control search-control">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Keyword, topic, or question ID" autocomplete="off" />
+        </label>
+      </section>
+
+      <section class="category-board" id="categoryBoard" aria-label="Category score details"></section>
+
+      <section class="quiz-feed" id="quizFeed" aria-live="polite"></section>
+
+      <section class="empty-state" id="emptyState" hidden>
+        <h2>No questions match those filters.</h2>
+        <p>Clear a filter or search term to bring the question cards back.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

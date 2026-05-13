@@ -1,0 +1,3590 @@
+{
+  "schema_version": "1.0",
+  "title": "Comprehensive Quiz: Basic Math Skills, Introduction to Statistics, and Data Collection and Presentation",
+  "description": "Multiple-choice quiz bank with identification-style and computation-style questions based on the uploaded course files.",
+  "question_format": "multiple_choice",
+  "question_type_values": [
+    "identification_mcq",
+    "concept_mcq",
+    "calculation_mcq",
+    "scenario_classification_mcq"
+  ],
+  "schema": {
+    "id": "string; unique question identifier",
+    "category": "string; major topic area",
+    "sub_category": "string; narrower lesson topic",
+    "question_type": "string; one of question_type_values",
+    "difficulty": "easy | moderate | hard",
+    "source": {
+      "file": "string; source file name",
+      "pages": "array<number>; page number(s) used"
+    },
+    "prompt": "string; question stem",
+    "options": [
+      {
+        "id": "A",
+        "text": "string"
+      },
+      {
+        "id": "B",
+        "text": "string"
+      },
+      {
+        "id": "C",
+        "text": "string"
+      },
+      {
+        "id": "D",
+        "text": "string"
+      }
+    ],
+    "answer": {
+      "option_id": "string; correct option id",
+      "text": "string; correct answer text"
+    },
+    "explanation": "string; short explanation of why the answer is correct",
+    "tags": "array<string>; searchable keywords"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Fractions",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "In the fraction a/b, what is a called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Denominator"
+        },
+        {
+          "id": "B",
+          "text": "Numerator"
+        },
+        {
+          "id": "C",
+          "text": "Quotient"
+        },
+        {
+          "id": "D",
+          "text": "Decimal"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Numerator"
+      },
+      "explanation": "In a fraction a/b, a is the numerator and b is the denominator.",
+      "tags": [
+        "fraction",
+        "numerator",
+        "denominator"
+      ]
+    },
+    {
+      "id": "Q002",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Fractions",
+      "question_type": "calculation_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "Ten students can play basketball in a class of forty students. What fraction of the class can play basketball?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "4/10"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "1/4"
+      },
+      "explanation": "10/40 reduces to 1/4.",
+      "tags": [
+        "fraction",
+        "lowest terms"
+      ]
+    },
+    {
+      "id": "Q003",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Fractions",
+      "question_type": "calculation_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "If 10 out of 40 students can play basketball, what fraction of the class cannot play basketball?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "3/4"
+      },
+      "explanation": "30 out of 40 cannot play basketball, and 30/40 reduces to 3/4.",
+      "tags": [
+        "fraction",
+        "complement"
+      ]
+    },
+    {
+      "id": "Q004",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Fractions and Ratios",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "In a class of 40 students, the ratio of girls to the total is 5/8. How many girls and boys are there?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 girls and 20 boys"
+        },
+        {
+          "id": "B",
+          "text": "25 girls and 15 boys"
+        },
+        {
+          "id": "C",
+          "text": "15 girls and 25 boys"
+        },
+        {
+          "id": "D",
+          "text": "30 girls and 10 boys"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "25 girls and 15 boys"
+      },
+      "explanation": "5/8 of 40 is 25 girls; 40 - 25 = 15 boys.",
+      "tags": [
+        "ratio",
+        "fraction"
+      ]
+    },
+    {
+      "id": "Q005",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Map Scale and Fractions",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "The distance between two towns on a map is 2 3/4 cm. If 1/2 cm represents 6 km, what is the actual distance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16.5 km"
+        },
+        {
+          "id": "B",
+          "text": "27 km"
+        },
+        {
+          "id": "C",
+          "text": "33 km"
+        },
+        {
+          "id": "D",
+          "text": "66 km"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "33 km"
+      },
+      "explanation": "1/2 cm = 6 km, so 1 cm = 12 km. Then 2.75 cm x 12 = 33 km.",
+      "tags": [
+        "map scale",
+        "mixed number"
+      ]
+    },
+    {
+      "id": "Q006",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Fractions",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "prompt": "How many 1/16 units are there in 2 5/8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "42"
+      },
+      "explanation": "2 5/8 = 21/8. Dividing by 1/16 gives (21/8) x 16 = 42.",
+      "tags": [
+        "division of fractions",
+        "mixed number"
+      ]
+    },
+    {
+      "id": "Q007",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Decimals",
+      "question_type": "concept_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "prompt": "How are decimals obtained from fractions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By multiplying the numerator and denominator"
+        },
+        {
+          "id": "B",
+          "text": "By dividing the numerator by the denominator"
+        },
+        {
+          "id": "C",
+          "text": "By subtracting the denominator from the numerator"
+        },
+        {
+          "id": "D",
+          "text": "By rounding the denominator"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "By dividing the numerator by the denominator"
+      },
+      "explanation": "The file defines decimals as obtained after dividing a fraction's numerator by its denominator.",
+      "tags": [
+        "decimal",
+        "fraction"
+      ]
+    },
+    {
+      "id": "Q008",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Decimals",
+      "question_type": "calculation_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "prompt": "Convert 9/4 to decimal form.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.225"
+        },
+        {
+          "id": "B",
+          "text": "2.25"
+        },
+        {
+          "id": "C",
+          "text": "3.25"
+        },
+        {
+          "id": "D",
+          "text": "4.9"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "2.25"
+      },
+      "explanation": "9 divided by 4 equals 2.25.",
+      "tags": [
+        "decimal conversion"
+      ]
+    },
+    {
+      "id": "Q009",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Decimals",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "prompt": "Convert 1.2525 to a fraction in lowest terms.",
+      "options": [
+        {
+          "id": "A",
+          "text": "501/400"
+        },
+        {
+          "id": "B",
+          "text": "12525/1000"
+        },
+        {
+          "id": "C",
+          "text": "2525/100"
+        },
+        {
+          "id": "D",
+          "text": "5/4"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "501/400"
+      },
+      "explanation": "1.2525 = 12525/10000, which reduces to 501/400.",
+      "tags": [
+        "decimal to fraction",
+        "lowest terms"
+      ]
+    },
+    {
+      "id": "Q010",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Percentages",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "prompt": "Which term refers to the number of times a part occurs in every one hundred parts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fraction"
+        },
+        {
+          "id": "B",
+          "text": "Decimal"
+        },
+        {
+          "id": "C",
+          "text": "Percentage"
+        },
+        {
+          "id": "D",
+          "text": "Ratio"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "Percentage"
+      },
+      "explanation": "Percentage expresses how many parts occur per 100 parts and is written with the percent sign.",
+      "tags": [
+        "percentage",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q011",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Percentages",
+      "question_type": "calculation_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "prompt": "Express 4/5 in percentage form.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "75%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "80%"
+      },
+      "explanation": "4/5 = 0.8 = 80%.",
+      "tags": [
+        "percentage conversion"
+      ]
+    },
+    {
+      "id": "Q012",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Percentages",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "prompt": "Ten grams of salt are dissolved in 1000 grams of water. What percent of the resulting saline solution is salt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.99%"
+        },
+        {
+          "id": "B",
+          "text": "1.00%"
+        },
+        {
+          "id": "C",
+          "text": "9.90%"
+        },
+        {
+          "id": "D",
+          "text": "10.00%"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "0.99%"
+      },
+      "explanation": "The total solution mass is 1010 g, so 10/1010 x 100 ≈ 0.99%.",
+      "tags": [
+        "percentage",
+        "word problem"
+      ]
+    },
+    {
+      "id": "Q013",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Percentages",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "prompt": "A candy jar has 15 lemons, 12 chocolates, and 3 mints. What percent of the candies are mints?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3%"
+        },
+        {
+          "id": "B",
+          "text": "10%"
+        },
+        {
+          "id": "C",
+          "text": "12%"
+        },
+        {
+          "id": "D",
+          "text": "15%"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "10%"
+      },
+      "explanation": "There are 30 candies total, and 3/30 x 100 = 10%.",
+      "tags": [
+        "percentage",
+        "word problem"
+      ]
+    },
+    {
+      "id": "Q014",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Rounding Off Numbers",
+      "question_type": "calculation_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "prompt": "Round 12.5068 to the nearest hundredths.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.50"
+        },
+        {
+          "id": "B",
+          "text": "12.51"
+        },
+        {
+          "id": "C",
+          "text": "12.506"
+        },
+        {
+          "id": "D",
+          "text": "13.00"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "12.51"
+      },
+      "explanation": "The thousandths digit is 6, so the hundredths digit rounds up.",
+      "tags": [
+        "rounding",
+        "decimal place value"
+      ]
+    },
+    {
+      "id": "Q015",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Rounding Off Numbers",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "prompt": "Round 0.04750 to the nearest thousandths.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.047"
+        },
+        {
+          "id": "B",
+          "text": "0.048"
+        },
+        {
+          "id": "C",
+          "text": "0.050"
+        },
+        {
+          "id": "D",
+          "text": "0.040"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "0.048"
+      },
+      "explanation": "The thousandths digit is 7 and the next digit is 5, so it rounds to 0.048.",
+      "tags": [
+        "rounding",
+        "thousandths"
+      ]
+    },
+    {
+      "id": "Q016",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Sigma Notation",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "prompt": "What does Σ from i = 1 to n of x_i represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x_1 x x_2 x ... x x_n"
+        },
+        {
+          "id": "B",
+          "text": "x_1 + x_2 + x_3 + ... + x_n"
+        },
+        {
+          "id": "C",
+          "text": "x_n - x_1"
+        },
+        {
+          "id": "D",
+          "text": "x_i divided by n"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "x_1 + x_2 + x_3 + ... + x_n"
+      },
+      "explanation": "Sigma notation represents a summation of terms from the lower index to the upper index.",
+      "tags": [
+        "sigma notation",
+        "summation"
+      ]
+    },
+    {
+      "id": "Q017",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Sigma Notation",
+      "question_type": "concept_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "prompt": "If c is a constant, which summation rule is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Σ(cx_i) = cΣx_i"
+        },
+        {
+          "id": "B",
+          "text": "Σ(cx_i) = Σc + Σx_i"
+        },
+        {
+          "id": "C",
+          "text": "Σc = c/n"
+        },
+        {
+          "id": "D",
+          "text": "Σ(x_i + y_i) = Σx_i - Σy_i"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Σ(cx_i) = cΣx_i"
+      },
+      "explanation": "A constant factor can be pulled outside the summation sign.",
+      "tags": [
+        "sigma notation",
+        "constant multiple rule"
+      ]
+    },
+    {
+      "id": "Q018",
+      "category": "Basic Mathematical Skills",
+      "sub_category": "Sigma Notation",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1 - Basic Math Skills.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "prompt": "If x1 = 4, x2 = 5, x3 = -2, and x4 = 3, what is Σ from i = 1 to 4 of x_i^2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "54"
+      },
+      "explanation": "4^2 + 5^2 + (-2)^2 + 3^2 = 16 + 25 + 4 + 9 = 54.",
+      "tags": [
+        "sigma notation",
+        "calculation"
+      ]
+    },
+    {
+      "id": "Q019",
+      "category": "Introduction to Statistics",
+      "sub_category": "Definition of Statistics",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "prompt": "Which field deals with the collection, presentation, analysis, and interpretation of quantitative data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statistics"
+        },
+        {
+          "id": "B",
+          "text": "Geometry"
+        },
+        {
+          "id": "C",
+          "text": "Accounting"
+        },
+        {
+          "id": "D",
+          "text": "Registration"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Statistics"
+      },
+      "explanation": "The file defines statistics as the science dealing with collection, presentation, analysis, and interpretation of quantitative data.",
+      "tags": [
+        "statistics",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q020",
+      "category": "Introduction to Statistics",
+      "sub_category": "Uses of Statistics",
+      "question_type": "concept_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "prompt": "Which is an example of using statistics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Forecasting election outcomes from survey returns"
+        },
+        {
+          "id": "B",
+          "text": "Memorizing the alphabet"
+        },
+        {
+          "id": "C",
+          "text": "Choosing a shirt by color only"
+        },
+        {
+          "id": "D",
+          "text": "Writing a poem without data"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Forecasting election outcomes from survey returns"
+      },
+      "explanation": "The file lists election surveys and forecasting as examples of the uses of statistics.",
+      "tags": [
+        "uses of statistics",
+        "survey"
+      ]
+    },
+    {
+      "id": "Q021",
+      "category": "Introduction to Statistics",
+      "sub_category": "Nature of Statistics",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "prompt": "Which branch of statistics organizes, summarizes, and presents data to yield meaningful information?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inferential statistics"
+        },
+        {
+          "id": "B",
+          "text": "Descriptive statistics"
+        },
+        {
+          "id": "C",
+          "text": "Experimental statistics"
+        },
+        {
+          "id": "D",
+          "text": "Registration statistics"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Descriptive statistics"
+      },
+      "explanation": "Descriptive statistics deals with organizing, summarizing, and presenting a mass of data.",
+      "tags": [
+        "descriptive statistics"
+      ]
+    },
+    {
+      "id": "Q022",
+      "category": "Introduction to Statistics",
+      "sub_category": "Nature of Statistics",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "prompt": "Which branch of statistics makes generalizations or predictions about an entire data set based on a subset?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Descriptive statistics"
+        },
+        {
+          "id": "B",
+          "text": "Inferential statistics"
+        },
+        {
+          "id": "C",
+          "text": "Tabular statistics"
+        },
+        {
+          "id": "D",
+          "text": "Nominal statistics"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Inferential statistics"
+      },
+      "explanation": "Inferential statistics deals with making generalizations based on only part of a body of data.",
+      "tags": [
+        "inferential statistics"
+      ]
+    },
+    {
+      "id": "Q023",
+      "category": "Introduction to Statistics",
+      "sub_category": "Nature of Statistics",
+      "question_type": "scenario_classification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "prompt": "A bowler wants to find his bowling average for the past 12 games. What type of statistics is being used?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Descriptive statistics"
+        },
+        {
+          "id": "B",
+          "text": "Inferential statistics"
+        },
+        {
+          "id": "C",
+          "text": "Random statistics"
+        },
+        {
+          "id": "D",
+          "text": "Nominal statistics"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Descriptive statistics"
+      },
+      "explanation": "Computing an average from past games summarizes existing data, so it is descriptive.",
+      "tags": [
+        "descriptive statistics",
+        "scenario"
+      ]
+    },
+    {
+      "id": "Q024",
+      "category": "Introduction to Statistics",
+      "sub_category": "Nature of Statistics",
+      "question_type": "scenario_classification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "prompt": "A manager predicts next year's sales performance from previous years' sales. What type of statistics is being used?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Descriptive statistics"
+        },
+        {
+          "id": "B",
+          "text": "Inferential statistics"
+        },
+        {
+          "id": "C",
+          "text": "Qualitative statistics"
+        },
+        {
+          "id": "D",
+          "text": "Census statistics"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Inferential statistics"
+      },
+      "explanation": "The manager is making a prediction beyond the observed data, which is inferential.",
+      "tags": [
+        "inferential statistics",
+        "prediction"
+      ]
+    },
+    {
+      "id": "Q025",
+      "category": "Introduction to Statistics",
+      "sub_category": "Basic Statistical Terms",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "prompt": "What is the set of all individuals or entities under consideration or study called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sample"
+        },
+        {
+          "id": "B",
+          "text": "Population"
+        },
+        {
+          "id": "C",
+          "text": "Statistic"
+        },
+        {
+          "id": "D",
+          "text": "Parameter"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Population"
+      },
+      "explanation": "Population is the set of all individuals or entities under study.",
+      "tags": [
+        "population",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q026",
+      "category": "Introduction to Statistics",
+      "sub_category": "Basic Statistical Terms",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "prompt": "What is a characteristic of interest measurable on each individual in the universe called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Variable"
+        },
+        {
+          "id": "B",
+          "text": "Frame"
+        },
+        {
+          "id": "C",
+          "text": "Class mark"
+        },
+        {
+          "id": "D",
+          "text": "Graph"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Variable"
+      },
+      "explanation": "A variable is a measurable characteristic of interest for individuals in the universe.",
+      "tags": [
+        "variable",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q027",
+      "category": "Introduction to Statistics",
+      "sub_category": "Types of Variables",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "prompt": "Which type of variable consists of categories or attributes with non-numerical characteristics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quantitative variable"
+        },
+        {
+          "id": "B",
+          "text": "Qualitative variable"
+        },
+        {
+          "id": "C",
+          "text": "Continuous variable"
+        },
+        {
+          "id": "D",
+          "text": "Discrete variable"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Qualitative variable"
+      },
+      "explanation": "Qualitative variables consist of categories or attributes rather than numerical measurements.",
+      "tags": [
+        "qualitative variable"
+      ]
+    },
+    {
+      "id": "Q028",
+      "category": "Introduction to Statistics",
+      "sub_category": "Types of Variables",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "prompt": "Which type of variable consists of numbers representing counts or measurements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qualitative variable"
+        },
+        {
+          "id": "B",
+          "text": "Quantitative variable"
+        },
+        {
+          "id": "C",
+          "text": "Nominal variable only"
+        },
+        {
+          "id": "D",
+          "text": "Ordinal variable only"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Quantitative variable"
+      },
+      "explanation": "Quantitative variables consist of numerical counts or measurements.",
+      "tags": [
+        "quantitative variable"
+      ]
+    },
+    {
+      "id": "Q029",
+      "category": "Introduction to Statistics",
+      "sub_category": "Classification of Quantitative Variables",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "prompt": "Which quantitative variable type results from a finite or countable number of possible values?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continuous quantitative variable"
+        },
+        {
+          "id": "B",
+          "text": "Discrete quantitative variable"
+        },
+        {
+          "id": "C",
+          "text": "Nominal variable"
+        },
+        {
+          "id": "D",
+          "text": "Ordinal variable"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Discrete quantitative variable"
+      },
+      "explanation": "Discrete variables have finite or countable possible values, such as number of books or students.",
+      "tags": [
+        "discrete variable"
+      ]
+    },
+    {
+      "id": "Q030",
+      "category": "Introduction to Statistics",
+      "sub_category": "Classification of Quantitative Variables",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "prompt": "Which quantitative variable type has infinitely many possible values on a continuous scale with no gaps?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discrete quantitative variable"
+        },
+        {
+          "id": "B",
+          "text": "Continuous quantitative variable"
+        },
+        {
+          "id": "C",
+          "text": "Nominal variable"
+        },
+        {
+          "id": "D",
+          "text": "Categorical variable"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Continuous quantitative variable"
+      },
+      "explanation": "Continuous variables can take infinitely many values along a continuous scale.",
+      "tags": [
+        "continuous variable"
+      ]
+    },
+    {
+      "id": "Q031",
+      "category": "Introduction to Statistics",
+      "sub_category": "Basic Statistical Terms",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "prompt": "What is a part of the population or a sub-collection of elements drawn from a population called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sample"
+        },
+        {
+          "id": "B",
+          "text": "Population"
+        },
+        {
+          "id": "C",
+          "text": "Parameter"
+        },
+        {
+          "id": "D",
+          "text": "Level"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Sample"
+      },
+      "explanation": "A sample is a part or sub-collection drawn from a population.",
+      "tags": [
+        "sample",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q032",
+      "category": "Introduction to Statistics",
+      "sub_category": "Basic Statistical Terms",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "prompt": "A numerical measurement describing a population characteristic is called a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statistic"
+        },
+        {
+          "id": "B",
+          "text": "Parameter"
+        },
+        {
+          "id": "C",
+          "text": "Caption"
+        },
+        {
+          "id": "D",
+          "text": "Class"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Parameter"
+      },
+      "explanation": "A parameter describes a characteristic of a population.",
+      "tags": [
+        "parameter",
+        "population"
+      ]
+    },
+    {
+      "id": "Q033",
+      "category": "Introduction to Statistics",
+      "sub_category": "Basic Statistical Terms",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "prompt": "A numerical measurement describing a sample characteristic is called a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statistic"
+        },
+        {
+          "id": "B",
+          "text": "Parameter"
+        },
+        {
+          "id": "C",
+          "text": "Population"
+        },
+        {
+          "id": "D",
+          "text": "Census"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Statistic"
+      },
+      "explanation": "A statistic describes a characteristic of a sample.",
+      "tags": [
+        "statistic",
+        "sample"
+      ]
+    },
+    {
+      "id": "Q034",
+      "category": "Introduction to Statistics",
+      "sub_category": "Survey Types",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "prompt": "Which survey gathers information from the entire population?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sampling survey"
+        },
+        {
+          "id": "B",
+          "text": "Census survey"
+        },
+        {
+          "id": "C",
+          "text": "Convenience survey"
+        },
+        {
+          "id": "D",
+          "text": "Closed survey"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Census survey"
+      },
+      "explanation": "A census survey gathers information from the entire population.",
+      "tags": [
+        "census",
+        "survey"
+      ]
+    },
+    {
+      "id": "Q035",
+      "category": "Introduction to Statistics",
+      "sub_category": "Levels of Measurement",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "prompt": "Which level of measurement consists of names, labels, or categories with no ordering scheme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nominal"
+        },
+        {
+          "id": "B",
+          "text": "Ordinal"
+        },
+        {
+          "id": "C",
+          "text": "Interval"
+        },
+        {
+          "id": "D",
+          "text": "Ratio"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Nominal"
+      },
+      "explanation": "Nominal data are labels or categories that cannot be arranged in a meaningful order.",
+      "tags": [
+        "levels of measurement",
+        "nominal"
+      ]
+    },
+    {
+      "id": "Q036",
+      "category": "Introduction to Statistics",
+      "sub_category": "Levels of Measurement",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "prompt": "Which level of measurement allows ordering but does not allow meaningful differences between values?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nominal"
+        },
+        {
+          "id": "B",
+          "text": "Ordinal"
+        },
+        {
+          "id": "C",
+          "text": "Interval"
+        },
+        {
+          "id": "D",
+          "text": "Ratio"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Ordinal"
+      },
+      "explanation": "Ordinal data can be arranged in order, but differences between values are not meaningful.",
+      "tags": [
+        "levels of measurement",
+        "ordinal"
+      ]
+    },
+    {
+      "id": "Q037",
+      "category": "Introduction to Statistics",
+      "sub_category": "Levels of Measurement",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "prompt": "Which level of measurement has meaningful differences but no inherent or natural zero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nominal"
+        },
+        {
+          "id": "B",
+          "text": "Ordinal"
+        },
+        {
+          "id": "C",
+          "text": "Interval"
+        },
+        {
+          "id": "D",
+          "text": "Ratio"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "Interval"
+      },
+      "explanation": "Interval data allow meaningful differences, but zero is not an inherent starting point.",
+      "tags": [
+        "levels of measurement",
+        "interval"
+      ]
+    },
+    {
+      "id": "Q038",
+      "category": "Introduction to Statistics",
+      "sub_category": "Levels of Measurement",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 1- Introduction.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "prompt": "Which level of measurement has an inherent zero and allows meaningful ratios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nominal"
+        },
+        {
+          "id": "B",
+          "text": "Ordinal"
+        },
+        {
+          "id": "C",
+          "text": "Interval"
+        },
+        {
+          "id": "D",
+          "text": "Ratio"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "Ratio"
+      },
+      "explanation": "Ratio data include a true zero, making differences and ratios meaningful.",
+      "tags": [
+        "levels of measurement",
+        "ratio"
+      ]
+    },
+    {
+      "id": "Q039",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Good Survey Questions",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "prompt": "Which is NOT listed as a characteristic of a good survey question?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unbiased"
+        },
+        {
+          "id": "B",
+          "text": "Clear and simply stated"
+        },
+        {
+          "id": "C",
+          "text": "Precise"
+        },
+        {
+          "id": "D",
+          "text": "Emotionally persuasive"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "Emotionally persuasive"
+      },
+      "explanation": "The file lists unbiased, clear/simple, precise, and easy to analyze as characteristics of a good question.",
+      "tags": [
+        "survey questions",
+        "good question"
+      ]
+    },
+    {
+      "id": "Q040",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Good Survey Questions",
+      "question_type": "scenario_classification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "prompt": "Which question is biased?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do you like classical music?"
+        },
+        {
+          "id": "B",
+          "text": "Do you listen to boring classical music?"
+        },
+        {
+          "id": "C",
+          "text": "Do you favor the enrollment procedure employed last semester?"
+        },
+        {
+          "id": "D",
+          "text": "What is your average grade last semester?"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Do you listen to boring classical music?"
+      },
+      "explanation": "The word 'boring' pressures the respondent and favors a negative response.",
+      "tags": [
+        "bias",
+        "survey question"
+      ]
+    },
+    {
+      "id": "Q041",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Survey Question Types",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "prompt": "Which type of survey question allows a free response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Open question"
+        },
+        {
+          "id": "B",
+          "text": "Closed question"
+        },
+        {
+          "id": "C",
+          "text": "Tabular question"
+        },
+        {
+          "id": "D",
+          "text": "Nominal question"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Open question"
+      },
+      "explanation": "An open question allows a free response.",
+      "tags": [
+        "open question",
+        "survey"
+      ]
+    },
+    {
+      "id": "Q042",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Survey Question Types",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "prompt": "Which type of survey question allows only a fixed response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Open question"
+        },
+        {
+          "id": "B",
+          "text": "Closed question"
+        },
+        {
+          "id": "C",
+          "text": "Inferential question"
+        },
+        {
+          "id": "D",
+          "text": "Continuous question"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Closed question"
+      },
+      "explanation": "A closed question restricts respondents to fixed options.",
+      "tags": [
+        "closed question",
+        "survey"
+      ]
+    },
+    {
+      "id": "Q043",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Data",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "prompt": "What type of data is collected from an original, first-hand source?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary data"
+        },
+        {
+          "id": "B",
+          "text": "Secondary data"
+        },
+        {
+          "id": "C",
+          "text": "Ordinal data"
+        },
+        {
+          "id": "D",
+          "text": "Ratio data"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Primary data"
+      },
+      "explanation": "Primary data come from original sources such as interviews and surveys.",
+      "tags": [
+        "primary data"
+      ]
+    },
+    {
+      "id": "Q044",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Data",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "prompt": "What type of data is collected from published or unpublished sources such as books, newspapers, and theses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary data"
+        },
+        {
+          "id": "B",
+          "text": "Secondary data"
+        },
+        {
+          "id": "C",
+          "text": "Raw data only"
+        },
+        {
+          "id": "D",
+          "text": "Experimental data only"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Secondary data"
+      },
+      "explanation": "Secondary data are collected from existing published or unpublished sources.",
+      "tags": [
+        "secondary data"
+      ]
+    },
+    {
+      "id": "Q045",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Data Collection Considerations",
+      "question_type": "concept_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "prompt": "When measuring a characteristic such as height, what does the file recommend for better results?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask the respondent to guess the value"
+        },
+        {
+          "id": "B",
+          "text": "Have the researcher do the measuring"
+        },
+        {
+          "id": "C",
+          "text": "Use only secondary data"
+        },
+        {
+          "id": "D",
+          "text": "Avoid measuring numerical characteristics"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Have the researcher do the measuring"
+      },
+      "explanation": "The file states that better results are achieved if the researcher measures the characteristic instead of asking the respondent.",
+      "tags": [
+        "data collection",
+        "measurement"
+      ]
+    },
+    {
+      "id": "Q046",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Methods of Data Collection",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "prompt": "Which data collection method uses at least two persons exchanging information?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct or interview method"
+        },
+        {
+          "id": "B",
+          "text": "Registration method"
+        },
+        {
+          "id": "C",
+          "text": "Observation method"
+        },
+        {
+          "id": "D",
+          "text": "Experiment method"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Direct or interview method"
+      },
+      "explanation": "The direct/interview method involves an interviewer and interviewee exchanging information.",
+      "tags": [
+        "interview method"
+      ]
+    },
+    {
+      "id": "Q047",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Methods of Data Collection",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "prompt": "Which data collection method uses written answers to prepared questions and can preserve anonymity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct or interview method"
+        },
+        {
+          "id": "B",
+          "text": "Indirect or questionnaire method"
+        },
+        {
+          "id": "C",
+          "text": "Experiment method"
+        },
+        {
+          "id": "D",
+          "text": "Registration method"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Indirect or questionnaire method"
+      },
+      "explanation": "The questionnaire method uses written answers and may allow freer responses due to anonymity.",
+      "tags": [
+        "questionnaire method"
+      ]
+    },
+    {
+      "id": "Q048",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Methods of Data Collection",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "prompt": "Which data collection method is used when the objective is to determine cause and effect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Observation method"
+        },
+        {
+          "id": "B",
+          "text": "Experiment method"
+        },
+        {
+          "id": "C",
+          "text": "Registration method"
+        },
+        {
+          "id": "D",
+          "text": "Textual method"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Experiment method"
+      },
+      "explanation": "The experiment method is used to determine the cause and effect of phenomena or events.",
+      "tags": [
+        "experiment method",
+        "cause and effect"
+      ]
+    },
+    {
+      "id": "Q049",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "prompt": "What is the process of selecting units from a population of interest to study and generalize results back to the population?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sampling"
+        },
+        {
+          "id": "B",
+          "text": "Rounding"
+        },
+        {
+          "id": "C",
+          "text": "Graphing"
+        },
+        {
+          "id": "D",
+          "text": "Captioning"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Sampling"
+      },
+      "explanation": "Sampling is the process of selecting units from a population to study and generalize results.",
+      "tags": [
+        "sampling",
+        "definition"
+      ]
+    },
+    {
+      "id": "Q050",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Advantages of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "prompt": "Which is NOT listed as an advantage of sampling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced cost"
+        },
+        {
+          "id": "B",
+          "text": "Greater speed"
+        },
+        {
+          "id": "C",
+          "text": "Greater scope"
+        },
+        {
+          "id": "D",
+          "text": "Guaranteed zero error"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "Guaranteed zero error"
+      },
+      "explanation": "The advantages listed are reduced cost, greater speed, greater scope, and greater accuracy; sampling does not guarantee zero error.",
+      "tags": [
+        "sampling advantages"
+      ]
+    },
+    {
+      "id": "Q051",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Sampling Definitions",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "prompt": "What is the entire group that the researcher is interested in called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sampled population"
+        },
+        {
+          "id": "B",
+          "text": "Target population"
+        },
+        {
+          "id": "C",
+          "text": "Sampling frame"
+        },
+        {
+          "id": "D",
+          "text": "Class interval"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Target population"
+      },
+      "explanation": "The target population is the entire group the researcher is interested in.",
+      "tags": [
+        "target population"
+      ]
+    },
+    {
+      "id": "Q052",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Sampling Definitions",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          20
+        ]
+      },
+      "prompt": "What is the listing of all individual units in the population called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Population frame"
+        },
+        {
+          "id": "B",
+          "text": "Relative frequency"
+        },
+        {
+          "id": "C",
+          "text": "Pie graph"
+        },
+        {
+          "id": "D",
+          "text": "Survey question"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Population frame"
+      },
+      "explanation": "The population frame is a listing of all individual units in the population.",
+      "tags": [
+        "population frame",
+        "sampling frame"
+      ]
+    },
+    {
+      "id": "Q053",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "prompt": "Which sampling type gives each individual in the population an equal likelihood of selection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convenience sampling"
+        },
+        {
+          "id": "B",
+          "text": "Random sampling"
+        },
+        {
+          "id": "C",
+          "text": "Quota sampling"
+        },
+        {
+          "id": "D",
+          "text": "Purposive sampling"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Random sampling"
+      },
+      "explanation": "Random sampling requires each individual to have an equal chance of being selected.",
+      "tags": [
+        "random sampling"
+      ]
+    },
+    {
+      "id": "Q054",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          23
+        ]
+      },
+      "prompt": "Which sampling method divides the population into categories or strata before randomly sampling within each group?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stratified random sampling"
+        },
+        {
+          "id": "B",
+          "text": "Convenience sampling"
+        },
+        {
+          "id": "C",
+          "text": "Snowball sampling"
+        },
+        {
+          "id": "D",
+          "text": "Registration sampling"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Stratified random sampling"
+      },
+      "explanation": "Stratified random sampling divides the population into strata and then randomly samples within each stratum.",
+      "tags": [
+        "stratified random sampling"
+      ]
+    },
+    {
+      "id": "Q055",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          24
+        ]
+      },
+      "prompt": "Which sampling method deliberately sets proportions of levels or strata within the sample?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Random sampling"
+        },
+        {
+          "id": "B",
+          "text": "Quota sampling"
+        },
+        {
+          "id": "C",
+          "text": "Observation method"
+        },
+        {
+          "id": "D",
+          "text": "Frequency polygon"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Quota sampling"
+      },
+      "explanation": "Quota sampling deliberately sets proportions of levels or strata within a sample.",
+      "tags": [
+        "quota sampling"
+      ]
+    },
+    {
+      "id": "Q056",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          25
+        ]
+      },
+      "prompt": "Which subset of purposive sampling asks participants to suggest other possible participants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Random sample"
+        },
+        {
+          "id": "B",
+          "text": "Snowball sample"
+        },
+        {
+          "id": "C",
+          "text": "Census sample"
+        },
+        {
+          "id": "D",
+          "text": "Tabular sample"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Snowball sample"
+      },
+      "explanation": "Snowball sampling asks participants to suggest other people who may be appropriate for the study.",
+      "tags": [
+        "snowball sampling",
+        "purposive sampling"
+      ]
+    },
+    {
+      "id": "Q057",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of Sampling",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          26
+        ]
+      },
+      "prompt": "Which sampling method is described as taking what you can get and is also called an accidental sample?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convenience sampling"
+        },
+        {
+          "id": "B",
+          "text": "Random sampling"
+        },
+        {
+          "id": "C",
+          "text": "Stratified sampling"
+        },
+        {
+          "id": "D",
+          "text": "Cluster sampling"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Convenience sampling"
+      },
+      "explanation": "Convenience sampling is described as taking what is available, or an accidental sample.",
+      "tags": [
+        "convenience sampling"
+      ]
+    },
+    {
+      "id": "Q058",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Data Presentation Methods",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          27
+        ]
+      },
+      "prompt": "Which method of presenting data is a narrative description of the gathered data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Textual method"
+        },
+        {
+          "id": "B",
+          "text": "Tabular method"
+        },
+        {
+          "id": "C",
+          "text": "Graphical method"
+        },
+        {
+          "id": "D",
+          "text": "Sampling method"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Textual method"
+      },
+      "explanation": "The textual method presents data through narrative description.",
+      "tags": [
+        "data presentation",
+        "textual method"
+      ]
+    },
+    {
+      "id": "Q059",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Data Presentation Methods",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          27
+        ]
+      },
+      "prompt": "Which method arranges information into columns and rows?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Textual method"
+        },
+        {
+          "id": "B",
+          "text": "Tabular method"
+        },
+        {
+          "id": "C",
+          "text": "Graphical method"
+        },
+        {
+          "id": "D",
+          "text": "Interview method"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Tabular method"
+      },
+      "explanation": "The tabular method systematically arranges information into rows and columns.",
+      "tags": [
+        "data presentation",
+        "tabular method"
+      ]
+    },
+    {
+      "id": "Q060",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Frequency Distribution Table",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          28
+        ]
+      },
+      "prompt": "What is a statistical table showing the frequency or number of observations in each defined class or category called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequency distribution table"
+        },
+        {
+          "id": "B",
+          "text": "Scatter graph"
+        },
+        {
+          "id": "C",
+          "text": "Survey plan"
+        },
+        {
+          "id": "D",
+          "text": "Sampling frame"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Frequency distribution table"
+      },
+      "explanation": "An FDT shows frequencies or counts of observations in defined classes or categories.",
+      "tags": [
+        "FDT",
+        "frequency distribution table"
+      ]
+    },
+    {
+      "id": "Q061",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Parts of a Statistical Table",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          28,
+          29
+        ]
+      },
+      "prompt": "Which part of a statistical table includes the table number and title?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Body"
+        },
+        {
+          "id": "B",
+          "text": "Caption"
+        },
+        {
+          "id": "C",
+          "text": "Stubs or classes"
+        },
+        {
+          "id": "D",
+          "text": "Table heading"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "Table heading"
+      },
+      "explanation": "The table heading includes the table number and title.",
+      "tags": [
+        "statistical table",
+        "table heading"
+      ]
+    },
+    {
+      "id": "Q062",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Parts of a Statistical Table",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          28,
+          29
+        ]
+      },
+      "prompt": "Which part of a statistical table refers to the classification or categories usually found at the leftmost side?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Caption"
+        },
+        {
+          "id": "B",
+          "text": "Stubs or classes"
+        },
+        {
+          "id": "C",
+          "text": "Body"
+        },
+        {
+          "id": "D",
+          "text": "Table heading"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Stubs or classes"
+      },
+      "explanation": "Stubs or classes describe the categories and are usually placed on the left side of a table.",
+      "tags": [
+        "statistical table",
+        "stubs",
+        "classes"
+      ]
+    },
+    {
+      "id": "Q063",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          30
+        ]
+      },
+      "prompt": "Which type of FDT groups data according to non-numerical categories?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qualitative or categorical FDT"
+        },
+        {
+          "id": "B",
+          "text": "Quantitative FDT"
+        },
+        {
+          "id": "C",
+          "text": "Relative cumulative FDT"
+        },
+        {
+          "id": "D",
+          "text": "Sigma FDT"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Qualitative or categorical FDT"
+      },
+      "explanation": "A qualitative or categorical FDT groups data into non-numerical categories.",
+      "tags": [
+        "FDT",
+        "categorical FDT"
+      ]
+    },
+    {
+      "id": "Q064",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Types of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          31
+        ]
+      },
+      "prompt": "Which type of FDT groups data according to numerical characteristics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qualitative FDT"
+        },
+        {
+          "id": "B",
+          "text": "Quantitative FDT"
+        },
+        {
+          "id": "C",
+          "text": "Nominal FDT only"
+        },
+        {
+          "id": "D",
+          "text": "Textual FDT"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Quantitative FDT"
+      },
+      "explanation": "A quantitative FDT groups data by numerical characteristics.",
+      "tags": [
+        "FDT",
+        "quantitative FDT"
+      ]
+    },
+    {
+      "id": "Q065",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Construction of FDT",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          32,
+          38,
+          39
+        ]
+      },
+      "prompt": "For the age data with lowest value 5 and highest value 57, what is the range R?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "57"
+        },
+        {
+          "id": "D",
+          "text": "62"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "52"
+      },
+      "explanation": "Range is highest value minus lowest value: 57 - 5 = 52.",
+      "tags": [
+        "FDT",
+        "range"
+      ]
+    },
+    {
+      "id": "Q066",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Construction of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          32
+        ]
+      },
+      "prompt": "What formula is given for determining the number of classes k?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k = N^2"
+        },
+        {
+          "id": "B",
+          "text": "k = sqrt(N)"
+        },
+        {
+          "id": "C",
+          "text": "k = R/N"
+        },
+        {
+          "id": "D",
+          "text": "k = highest value - lowest value"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "k = sqrt(N)"
+      },
+      "explanation": "The file gives k = sqrt(N), where N is the total number of observations.",
+      "tags": [
+        "FDT",
+        "number of classes"
+      ]
+    },
+    {
+      "id": "Q067",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Construction of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          36
+        ]
+      },
+      "prompt": "What does class mark (CM) represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The total number of observations"
+        },
+        {
+          "id": "B",
+          "text": "The midpoint of the class interval"
+        },
+        {
+          "id": "C",
+          "text": "The lowest raw score"
+        },
+        {
+          "id": "D",
+          "text": "The number of classes"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "The midpoint of the class interval"
+      },
+      "explanation": "Class mark is the midpoint of a class interval.",
+      "tags": [
+        "FDT",
+        "class mark"
+      ]
+    },
+    {
+      "id": "Q068",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Construction of FDT",
+      "question_type": "calculation_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          36,
+          40
+        ]
+      },
+      "prompt": "In the FDT example, a class has frequency 5 and N = 40. What is its relative frequency percentage?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5%"
+        },
+        {
+          "id": "B",
+          "text": "10%"
+        },
+        {
+          "id": "C",
+          "text": "12.5%"
+        },
+        {
+          "id": "D",
+          "text": "20%"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "12.5%"
+      },
+      "explanation": "Relative frequency percentage is frequency/N x 100 = 5/40 x 100 = 12.5%.",
+      "tags": [
+        "FDT",
+        "relative frequency"
+      ]
+    },
+    {
+      "id": "Q069",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Graphical Presentation",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          41
+        ]
+      },
+      "prompt": "What is a graph or chart used for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Showing numerical values or relationships in pictorial form"
+        },
+        {
+          "id": "B",
+          "text": "Replacing all data collection"
+        },
+        {
+          "id": "C",
+          "text": "Ensuring every sample is random"
+        },
+        {
+          "id": "D",
+          "text": "Converting decimals into fractions only"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Showing numerical values or relationships in pictorial form"
+      },
+      "explanation": "The file defines a graph or chart as a device for showing numerical values or relationships in pictorial form.",
+      "tags": [
+        "graph",
+        "chart"
+      ]
+    },
+    {
+      "id": "Q070",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Qualities of a Good Graph",
+      "question_type": "identification_mcq",
+      "difficulty": "easy",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          42,
+          43,
+          44
+        ]
+      },
+      "prompt": "Which is NOT one of the listed qualities of a good graph?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accurate"
+        },
+        {
+          "id": "B",
+          "text": "Clear"
+        },
+        {
+          "id": "C",
+          "text": "Simple"
+        },
+        {
+          "id": "D",
+          "text": "Crowded with ornamentation"
+        }
+      ],
+      "answer": {
+        "option_id": "D",
+        "text": "Crowded with ornamentation"
+      },
+      "explanation": "A good graph should be accurate, clear, simple, and have good appearance; it should not be cluttered.",
+      "tags": [
+        "good graph",
+        "graph qualities"
+      ]
+    },
+    {
+      "id": "Q071",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Common Types of Graph",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          46
+        ]
+      },
+      "prompt": "Which graph is used to present measurements or values thought to be related?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scatter graph"
+        },
+        {
+          "id": "B",
+          "text": "Pie graph"
+        },
+        {
+          "id": "C",
+          "text": "Frequency table"
+        },
+        {
+          "id": "D",
+          "text": "Census graph"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Scatter graph"
+      },
+      "explanation": "A scatter graph presents measurements or values thought to be related.",
+      "tags": [
+        "scatter graph"
+      ]
+    },
+    {
+      "id": "Q072",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Common Types of Graph",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          47
+        ]
+      },
+      "prompt": "Which graph is especially useful for showing trends over a period of time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Line graph"
+        },
+        {
+          "id": "B",
+          "text": "Pie graph"
+        },
+        {
+          "id": "C",
+          "text": "Sampling frame"
+        },
+        {
+          "id": "D",
+          "text": "Frequency distribution table"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Line graph"
+      },
+      "explanation": "A line graph is especially useful for displaying trends over time.",
+      "tags": [
+        "line graph",
+        "trends"
+      ]
+    },
+    {
+      "id": "Q073",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Common Types of Graph",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          48
+        ]
+      },
+      "prompt": "Which graph is circular and shows how a total quantity is distributed among categories?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scatter graph"
+        },
+        {
+          "id": "B",
+          "text": "Line graph"
+        },
+        {
+          "id": "C",
+          "text": "Pie graph"
+        },
+        {
+          "id": "D",
+          "text": "Frequency polygon"
+        }
+      ],
+      "answer": {
+        "option_id": "C",
+        "text": "Pie graph"
+      },
+      "explanation": "A pie graph is circular and its pieces represent the proportions of a total.",
+      "tags": [
+        "pie graph"
+      ]
+    },
+    {
+      "id": "Q074",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Graphical Presentation of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          50
+        ]
+      },
+      "prompt": "Which graph displays classes on the horizontal axis and frequencies on the vertical axis, with bar heights corresponding to class frequency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequency histogram"
+        },
+        {
+          "id": "B",
+          "text": "Pie graph"
+        },
+        {
+          "id": "C",
+          "text": "Scatter graph"
+        },
+        {
+          "id": "D",
+          "text": "Open question"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Frequency histogram"
+      },
+      "explanation": "A frequency histogram uses classes on the horizontal axis and frequencies on the vertical axis.",
+      "tags": [
+        "histogram",
+        "FDT graph"
+      ]
+    },
+    {
+      "id": "Q075",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Graphical Presentation of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "moderate",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          52
+        ]
+      },
+      "prompt": "Which graph is made by plotting frequencies at class marks and connecting the points with straight lines?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequency polygon"
+        },
+        {
+          "id": "B",
+          "text": "Pie graph"
+        },
+        {
+          "id": "C",
+          "text": "Column graph"
+        },
+        {
+          "id": "D",
+          "text": "Sampling frame"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Frequency polygon"
+      },
+      "explanation": "A frequency polygon plots class frequencies at class marks and connects the plotted points.",
+      "tags": [
+        "frequency polygon",
+        "FDT graph"
+      ]
+    },
+    {
+      "id": "Q076",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Graphical Presentation of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "hard",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          53
+        ]
+      },
+      "prompt": "For a less-than ogive, what is plotted against the upper true class boundary (UTCB)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Less-than cumulative frequency"
+        },
+        {
+          "id": "B",
+          "text": "Greater-than cumulative frequency"
+        },
+        {
+          "id": "C",
+          "text": "Class mark only"
+        },
+        {
+          "id": "D",
+          "text": "Relative frequency only"
+        }
+      ],
+      "answer": {
+        "option_id": "A",
+        "text": "Less-than cumulative frequency"
+      },
+      "explanation": "The file states that for a less-than ogive, <CF is plotted against the UTCB.",
+      "tags": [
+        "ogive",
+        "cumulative frequency"
+      ]
+    },
+    {
+      "id": "Q077",
+      "category": "Data Collection and Presentation",
+      "sub_category": "Graphical Presentation of FDT",
+      "question_type": "identification_mcq",
+      "difficulty": "hard",
+      "source": {
+        "file": "Chapter 2 - Data Collection and Presentation.pdf",
+        "pages": [
+          53
+        ]
+      },
+      "prompt": "For a greater-than ogive, what is plotted against the lower true class boundary (LTCB)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Less-than cumulative frequency"
+        },
+        {
+          "id": "B",
+          "text": "Greater-than cumulative frequency"
+        },
+        {
+          "id": "C",
+          "text": "Class size"
+        },
+        {
+          "id": "D",
+          "text": "Number of classes"
+        }
+      ],
+      "answer": {
+        "option_id": "B",
+        "text": "Greater-than cumulative frequency"
+      },
+      "explanation": "The file states that for a greater-than ogive, >CF is plotted against the LTCB.",
+      "tags": [
+        "ogive",
+        "cumulative frequency"
+      ]
+    }
+  ],
+  "answer_key": [
+    {
+      "id": "Q001",
+      "answer": "B",
+      "answer_text": "Numerator"
+    },
+    {
+      "id": "Q002",
+      "answer": "B",
+      "answer_text": "1/4"
+    },
+    {
+      "id": "Q003",
+      "answer": "C",
+      "answer_text": "3/4"
+    },
+    {
+      "id": "Q004",
+      "answer": "B",
+      "answer_text": "25 girls and 15 boys"
+    },
+    {
+      "id": "Q005",
+      "answer": "C",
+      "answer_text": "33 km"
+    },
+    {
+      "id": "Q006",
+      "answer": "D",
+      "answer_text": "42"
+    },
+    {
+      "id": "Q007",
+      "answer": "B",
+      "answer_text": "By dividing the numerator by the denominator"
+    },
+    {
+      "id": "Q008",
+      "answer": "B",
+      "answer_text": "2.25"
+    },
+    {
+      "id": "Q009",
+      "answer": "A",
+      "answer_text": "501/400"
+    },
+    {
+      "id": "Q010",
+      "answer": "C",
+      "answer_text": "Percentage"
+    },
+    {
+      "id": "Q011",
+      "answer": "D",
+      "answer_text": "80%"
+    },
+    {
+      "id": "Q012",
+      "answer": "A",
+      "answer_text": "0.99%"
+    },
+    {
+      "id": "Q013",
+      "answer": "B",
+      "answer_text": "10%"
+    },
+    {
+      "id": "Q014",
+      "answer": "B",
+      "answer_text": "12.51"
+    },
+    {
+      "id": "Q015",
+      "answer": "B",
+      "answer_text": "0.048"
+    },
+    {
+      "id": "Q016",
+      "answer": "B",
+      "answer_text": "x_1 + x_2 + x_3 + ... + x_n"
+    },
+    {
+      "id": "Q017",
+      "answer": "A",
+      "answer_text": "Σ(cx_i) = cΣx_i"
+    },
+    {
+      "id": "Q018",
+      "answer": "C",
+      "answer_text": "54"
+    },
+    {
+      "id": "Q019",
+      "answer": "A",
+      "answer_text": "Statistics"
+    },
+    {
+      "id": "Q020",
+      "answer": "A",
+      "answer_text": "Forecasting election outcomes from survey returns"
+    },
+    {
+      "id": "Q021",
+      "answer": "B",
+      "answer_text": "Descriptive statistics"
+    },
+    {
+      "id": "Q022",
+      "answer": "B",
+      "answer_text": "Inferential statistics"
+    },
+    {
+      "id": "Q023",
+      "answer": "A",
+      "answer_text": "Descriptive statistics"
+    },
+    {
+      "id": "Q024",
+      "answer": "B",
+      "answer_text": "Inferential statistics"
+    },
+    {
+      "id": "Q025",
+      "answer": "B",
+      "answer_text": "Population"
+    },
+    {
+      "id": "Q026",
+      "answer": "A",
+      "answer_text": "Variable"
+    },
+    {
+      "id": "Q027",
+      "answer": "B",
+      "answer_text": "Qualitative variable"
+    },
+    {
+      "id": "Q028",
+      "answer": "B",
+      "answer_text": "Quantitative variable"
+    },
+    {
+      "id": "Q029",
+      "answer": "B",
+      "answer_text": "Discrete quantitative variable"
+    },
+    {
+      "id": "Q030",
+      "answer": "B",
+      "answer_text": "Continuous quantitative variable"
+    },
+    {
+      "id": "Q031",
+      "answer": "A",
+      "answer_text": "Sample"
+    },
+    {
+      "id": "Q032",
+      "answer": "B",
+      "answer_text": "Parameter"
+    },
+    {
+      "id": "Q033",
+      "answer": "A",
+      "answer_text": "Statistic"
+    },
+    {
+      "id": "Q034",
+      "answer": "B",
+      "answer_text": "Census survey"
+    },
+    {
+      "id": "Q035",
+      "answer": "A",
+      "answer_text": "Nominal"
+    },
+    {
+      "id": "Q036",
+      "answer": "B",
+      "answer_text": "Ordinal"
+    },
+    {
+      "id": "Q037",
+      "answer": "C",
+      "answer_text": "Interval"
+    },
+    {
+      "id": "Q038",
+      "answer": "D",
+      "answer_text": "Ratio"
+    },
+    {
+      "id": "Q039",
+      "answer": "D",
+      "answer_text": "Emotionally persuasive"
+    },
+    {
+      "id": "Q040",
+      "answer": "B",
+      "answer_text": "Do you listen to boring classical music?"
+    },
+    {
+      "id": "Q041",
+      "answer": "A",
+      "answer_text": "Open question"
+    },
+    {
+      "id": "Q042",
+      "answer": "B",
+      "answer_text": "Closed question"
+    },
+    {
+      "id": "Q043",
+      "answer": "A",
+      "answer_text": "Primary data"
+    },
+    {
+      "id": "Q044",
+      "answer": "B",
+      "answer_text": "Secondary data"
+    },
+    {
+      "id": "Q045",
+      "answer": "B",
+      "answer_text": "Have the researcher do the measuring"
+    },
+    {
+      "id": "Q046",
+      "answer": "A",
+      "answer_text": "Direct or interview method"
+    },
+    {
+      "id": "Q047",
+      "answer": "B",
+      "answer_text": "Indirect or questionnaire method"
+    },
+    {
+      "id": "Q048",
+      "answer": "B",
+      "answer_text": "Experiment method"
+    },
+    {
+      "id": "Q049",
+      "answer": "A",
+      "answer_text": "Sampling"
+    },
+    {
+      "id": "Q050",
+      "answer": "D",
+      "answer_text": "Guaranteed zero error"
+    },
+    {
+      "id": "Q051",
+      "answer": "B",
+      "answer_text": "Target population"
+    },
+    {
+      "id": "Q052",
+      "answer": "A",
+      "answer_text": "Population frame"
+    },
+    {
+      "id": "Q053",
+      "answer": "B",
+      "answer_text": "Random sampling"
+    },
+    {
+      "id": "Q054",
+      "answer": "A",
+      "answer_text": "Stratified random sampling"
+    },
+    {
+      "id": "Q055",
+      "answer": "B",
+      "answer_text": "Quota sampling"
+    },
+    {
+      "id": "Q056",
+      "answer": "B",
+      "answer_text": "Snowball sample"
+    },
+    {
+      "id": "Q057",
+      "answer": "A",
+      "answer_text": "Convenience sampling"
+    },
+    {
+      "id": "Q058",
+      "answer": "A",
+      "answer_text": "Textual method"
+    },
+    {
+      "id": "Q059",
+      "answer": "B",
+      "answer_text": "Tabular method"
+    },
+    {
+      "id": "Q060",
+      "answer": "A",
+      "answer_text": "Frequency distribution table"
+    },
+    {
+      "id": "Q061",
+      "answer": "D",
+      "answer_text": "Table heading"
+    },
+    {
+      "id": "Q062",
+      "answer": "B",
+      "answer_text": "Stubs or classes"
+    },
+    {
+      "id": "Q063",
+      "answer": "A",
+      "answer_text": "Qualitative or categorical FDT"
+    },
+    {
+      "id": "Q064",
+      "answer": "B",
+      "answer_text": "Quantitative FDT"
+    },
+    {
+      "id": "Q065",
+      "answer": "B",
+      "answer_text": "52"
+    },
+    {
+      "id": "Q066",
+      "answer": "B",
+      "answer_text": "k = sqrt(N)"
+    },
+    {
+      "id": "Q067",
+      "answer": "B",
+      "answer_text": "The midpoint of the class interval"
+    },
+    {
+      "id": "Q068",
+      "answer": "C",
+      "answer_text": "12.5%"
+    },
+    {
+      "id": "Q069",
+      "answer": "A",
+      "answer_text": "Showing numerical values or relationships in pictorial form"
+    },
+    {
+      "id": "Q070",
+      "answer": "D",
+      "answer_text": "Crowded with ornamentation"
+    },
+    {
+      "id": "Q071",
+      "answer": "A",
+      "answer_text": "Scatter graph"
+    },
+    {
+      "id": "Q072",
+      "answer": "A",
+      "answer_text": "Line graph"
+    },
+    {
+      "id": "Q073",
+      "answer": "C",
+      "answer_text": "Pie graph"
+    },
+    {
+      "id": "Q074",
+      "answer": "A",
+      "answer_text": "Frequency histogram"
+    },
+    {
+      "id": "Q075",
+      "answer": "A",
+      "answer_text": "Frequency polygon"
+    },
+    {
+      "id": "Q076",
+      "answer": "A",
+      "answer_text": "Less-than cumulative frequency"
+    },
+    {
+      "id": "Q077",
+      "answer": "B",
+      "answer_text": "Greater-than cumulative frequency"
+    }
+  ]
+}
